@@ -144,7 +144,7 @@ package object html:
     out.print(in.parseDateTime(date))
 
   private val df = DateTimeFormatter
-    .ofPattern("dd MMM YYYY 'at' HH:mm '(UTC)'")
+    .ofPattern("dd MMM yyyy 'at' HH:mm '(UTC)'")
     .withZone(ZoneId.systemDefault.normalized())
     .withLocale(Locale.ENGLISH)
 
